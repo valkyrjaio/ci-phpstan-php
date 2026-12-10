@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "95d68e4617cb0014b5f10c93da3d246c",
+    "content-hash": "4002d6e2187b2df64d9b7a886f9b4cec",
     "packages": [],
     "packages-dev": [
         {
@@ -305,16 +305,16 @@
         },
         {
             "name": "valkyrja/ci-phpcodesniffer",
-            "version": "v26.3.100",
+            "version": "v26.3.101",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phpcodesniffer-php.git",
-                "reference": "84c4c19b6263c59b66471fed18dd65b14ad2b989"
+                "reference": "714fecea0f893e21b040759cc7197220a0efc8b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phpcodesniffer-php/zipball/84c4c19b6263c59b66471fed18dd65b14ad2b989",
-                "reference": "84c4c19b6263c59b66471fed18dd65b14ad2b989",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phpcodesniffer-php/zipball/714fecea0f893e21b040759cc7197220a0efc8b4",
+                "reference": "714fecea0f893e21b040759cc7197220a0efc8b4",
                 "shasum": ""
             },
             "require": {
@@ -347,10 +347,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phpcodesniffer-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phpcodesniffer-php/tree/v26.3.100"
+                "source": "https://github.com/valkyrjaio/ci-phpcodesniffer-php/tree/v26.3.101"
             },
-            "time": "2026-12-07T22:51:54+00:00",
-            "published-time": "2026-12-07T22:52:04+00:00"
+            "time": "2026-12-08T22:14:50+00:00",
+            "published-time": "2026-12-08T22:15:02+00:00"
         }
     ],
     "aliases": [],

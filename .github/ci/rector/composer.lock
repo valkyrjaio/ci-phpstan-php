@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f869717868e9dbdfb27df8c1d90e679c",
+    "content-hash": "60f9a119762217379d7db86c20014487",
     "packages": [],
     "packages-dev": [
         {
@@ -166,16 +166,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.4",
+            "version": "2.9.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "7c28bf98472657d5ab645fcaeea680917727fd28"
+                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/7c28bf98472657d5ab645fcaeea680917727fd28",
-                "reference": "7c28bf98472657d5ab645fcaeea680917727fd28",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/ae2faa542579ec7945a22272b4c6d17104bcb3da",
+                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da",
                 "shasum": ""
             },
             "require": {
@@ -183,6 +183,7 @@
                 "phpstan/phpstan": "^2.4"
             },
             "conflict": {
+                "driftingly/rector-laravel": "*",
                 "rector/rector-doctrine": "*",
                 "rector/rector-downgrade-php": "*",
                 "rector/rector-pest": "*",
@@ -212,7 +213,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.4"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.5"
             },
             "funding": [
                 {
@@ -220,21 +221,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-07T22:25:11+00:00",
-            "published-time": "2026-12-07T22:25:17+00:00"
+            "time": "2026-12-13T21:12:58+00:00",
+            "published-time": "2026-12-13T21:13:04+00:00"
         },
         {
             "name": "valkyrja/ci-rector",
-            "version": "v26.3.86",
+            "version": "v26.3.87",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-rector-php.git",
-                "reference": "76f947f5cabe51c19686de743acd0fb9be690381"
+                "reference": "ff9be3e6655aec521ee4edfe4d1cc7510c9742f7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-rector-php/zipball/76f947f5cabe51c19686de743acd0fb9be690381",
-                "reference": "76f947f5cabe51c19686de743acd0fb9be690381",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-rector-php/zipball/ff9be3e6655aec521ee4edfe4d1cc7510c9742f7",
+                "reference": "ff9be3e6655aec521ee4edfe4d1cc7510c9742f7",
                 "shasum": ""
             },
             "require": {
@@ -267,10 +268,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-rector-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-rector-php/tree/v26.3.86"
+                "source": "https://github.com/valkyrjaio/ci-rector-php/tree/v26.3.87"
             },
-            "time": "2026-12-12T03:58:16+00:00",
-            "published-time": "2026-12-12T03:58:26+00:00"
+            "time": "2026-12-13T02:34:30+00:00",
+            "published-time": "2026-12-13T02:34:40+00:00"
         }
     ],
     "aliases": [],

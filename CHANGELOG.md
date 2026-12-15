@@ -1,6 +1,12 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpstan/compare/v26.3.106...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpstan/compare/v26.3.107...26.x)
+
+## [v26.3.107](https://github.com/valkyrjaio/phpstan/compare/v26.3.106...v26.3.107) - 2026-12-15
+
+* [Workflow] ci: Update .github workflow refs to v26.27.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpstan-php/pull/435
+* [Workflow] ci: Update .github workflow refs to v26.28.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpstan-php/pull/437
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpstan-php/pull/433
 
 ## [v26.3.106](https://github.com/valkyrjaio/phpstan/compare/v26.3.105...v26.3.106) - 2026-12-13
 

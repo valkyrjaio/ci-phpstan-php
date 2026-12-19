@@ -19,12 +19,12 @@ final class PhpStanInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.3.110';
+    public const string VERSION = '26.3.111';
 
     /**
      * The PhpStan package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 18 2026 09:41:54 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 19 2026 08:52:30 MST';
 }

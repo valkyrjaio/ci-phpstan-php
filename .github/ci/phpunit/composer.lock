@@ -202,16 +202,16 @@
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.6.2",
+            "version": "2.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd"
+                "reference": "3cecfccb76385ca591302f0b1ee66f57e1b63652"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/3cecfccb76385ca591302f0b1ee66f57e1b63652",
+                "reference": "3cecfccb76385ca591302f0b1ee66f57e1b63652",
                 "shasum": ""
             },
             "require": {
@@ -266,7 +266,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.6.2"
+                "source": "https://github.com/guzzle/promises/tree/2.6.3"
             },
             "funding": [
                 {
@@ -282,8 +282,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T03:45:23+00:00",
-            "published-time": "2026-11-21T03:46:19+00:00"
+            "time": "2026-12-25T19:48:14+00:00",
+            "published-time": "2026-12-25T19:49:24+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
@@ -4042,16 +4042,16 @@
         },
         {
             "name": "valkyrja/ci-phpunit",
-            "version": "v26.6.110",
+            "version": "v26.6.111",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phpunit-php.git",
-                "reference": "7c7d418a19be1d3db9f33561a497da32fcaa5e61"
+                "reference": "329cb635969d5818a250987c450ec605746e97f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phpunit-php/zipball/7c7d418a19be1d3db9f33561a497da32fcaa5e61",
-                "reference": "7c7d418a19be1d3db9f33561a497da32fcaa5e61",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phpunit-php/zipball/329cb635969d5818a250987c450ec605746e97f6",
+                "reference": "329cb635969d5818a250987c450ec605746e97f6",
                 "shasum": ""
             },
             "require": {
@@ -4060,7 +4060,7 @@
                 "php": ">=8.4.27",
                 "php-coveralls/php-coveralls": "^2.9.1",
                 "phpunit/phpcov": "^13.3.1",
-                "phpunit/phpunit": "^13.5.5"
+                "phpunit/phpunit": "^13.5.6"
             },
             "type": "project",
             "autoload": {
@@ -4087,10 +4087,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phpunit-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phpunit-php/tree/v26.6.110"
+                "source": "https://github.com/valkyrjaio/ci-phpunit-php/tree/v26.6.111"
             },
-            "time": "2026-12-24T17:34:56+00:00",
-            "published-time": "2026-12-24T17:35:05+00:00"
+            "time": "2026-12-25T17:31:54+00:00",
+            "published-time": "2026-12-25T17:32:02+00:00"
         }
     ],
     "aliases": [],

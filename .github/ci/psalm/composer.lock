@@ -3305,21 +3305,21 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.117",
+            "version": "v26.3.118",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "25a2006bf88707185f6487353a78217036930e55"
+                "reference": "586476efbdec43746a25be67e61df5780b042148"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/25a2006bf88707185f6487353a78217036930e55",
-                "reference": "25a2006bf88707185f6487353a78217036930e55",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/586476efbdec43746a25be67e61df5780b042148",
+                "reference": "586476efbdec43746a25be67e61df5780b042148",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.27",
-                "vimeo/psalm": "^6.22.0"
+                "vimeo/psalm": "^6.22.1"
             },
             "type": "project",
             "autoload": {
@@ -3346,23 +3346,23 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.117"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.118"
             },
-            "time": "2026-12-25T17:31:25+00:00",
-            "published-time": "2026-12-25T17:32:40+00:00"
+            "time": "2026-12-26T16:52:48+00:00",
+            "published-time": "2026-12-26T16:54:12+00:00"
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.1",
+            "version": "6.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4"
+                "reference": "3cf06aee608c504994dddf68928a756876987da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
-                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
+                "reference": "3cf06aee608c504994dddf68928a756876987da5",
                 "shasum": ""
             },
             "require": {
@@ -3467,8 +3467,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-26T11:55:14+00:00",
-            "published-time": "2026-12-26T12:30:08+00:00"
+            "time": "2026-12-26T23:04:48+00:00",
+            "published-time": "2026-12-27T00:44:04+00:00"
         },
         {
             "name": "webmozart/assert",
